@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ui_f7f5ef"
+    android:orientation="vertical">
+
+    <include
+        layout="@layout/page_header"
+        android:layout_width="match_parent"
+        android:layout_height="112dp" />
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@color/ui_f7f5ef"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/report_filter_week"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginEnd="8dp"
+                android:minHeight="0dp"
+                android:minWidth="68dp"
+                android:paddingStart="13dp"
+                android:paddingEnd="13dp"
+                android:text="@string/report_filter_week"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:backgroundTint="@color/ui_e8ddbb"
+                app:cornerRadius="14dp"
+                app:strokeColor="@color/ui_9a6e00"
+                app:strokeWidth="1dp"
+                android:insetBottom="0dp"
+                android:insetTop="0dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/report_filter_month"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginEnd="8dp"
+                android:minHeight="0dp"
+                android:minWidth="68dp"
+                android:paddingStart="13dp"
+                android:paddingEnd="13dp"
+                android:text="@string/report_filter_month"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:backgroundTint="@color/ui_ffffff"
+                app:cornerRadius="14dp"
+                app:strokeColor="@color/ui_e7ddc8"
+                app:strokeWidth="1dp"
+                android:insetBottom="0dp"
+                android:insetTop="0dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/report_filter_year"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginEnd="8dp"
+                android:minHeight="0dp"
+                android:minWidth="68dp"
+                android:paddingStart="13dp"
+                android:paddingEnd="13dp"
+                android:text="@string/report_filter_year"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:backgroundTint="@color/ui_ffffff"
+                app:cornerRadius="14dp"
+                app:strokeColor="@color/ui_e7ddc8"
+                app:strokeWidth="1dp"
+                android:insetBottom="0dp"
+                android:insetTop="0dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/report_filter_custom"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:minHeight="0dp"
+                android:paddingStart="13dp"
+                android:paddingEnd="13dp"
+                android:text="@string/report_filter_custom"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:backgroundTint="@color/ui_ffffff"
+                app:cornerRadius="14dp"
+                app:strokeColor="@color/ui_e7ddc8"
+                app:strokeWidth="1dp"
+                android:insetBottom="0dp"
+                android:insetTop="0dp" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <TextView
+        android:id="@+id/report_period_label"
+        android:layout_width="match_parent"
+        android:layout_height="42dp"
+        android:layout_marginStart="18dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="18dp"
+        android:elevation="4dp"
+        android:gravity="center"
+        android:textColor="@color/ui_704900"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:background="@drawable/report_period_background" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="34dp"
+        android:gravity="center"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:text="@string/report_transfers_excluded"
+        android:textColor="@color/ui_77716a"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/report_error"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:textColor="@color/ui_a12622"
+        android:visibility="gone" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingTop="6dp"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp">
+
+        <LinearLayout
+            android:id="@+id/report_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="12dp">
+
+            <TextView
+                android:id="@+id/report_empty"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:background="@drawable/report_empty_background"
+                android:elevation="4dp"
+                android:gravity="center"
+                android:padding="22dp"
+                android:text="@string/report_empty"
+                android:textColor="@color/ui_77716a"
+                android:textSize="16sp"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:id="@+id/report_results"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="2dp"
+                    android:layout_marginBottom="10dp"
+                    android:text="@string/report_summary_heading"
+                    android:textColor="@color/ui_20252b"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="2dp"
+                    app:cardBackgroundColor="@color/ui_ffffff"
+                    app:cardCornerRadius="18dp"
+                    app:cardElevation="4dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:paddingStart="10dp"
+                        android:paddingTop="17dp"
+                        android:paddingEnd="10dp"
+                        android:paddingBottom="17dp">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/report_income"
+                                android:letterSpacing="0.05"
+                                android:textColor="@color/ui_77716a"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:id="@+id/report_income_value"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="5dp"
+                                android:ellipsize="end"
+                                android:gravity="center"
+                                android:maxLines="1"
+                                android:textColor="@color/ui_287a42"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <View
+                            android:layout_width="1dp"
+                            android:layout_height="match_parent"
+                            android:background="@color/ui_efeae0" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/report_expenses"
+                                android:letterSpacing="0.05"
+                                android:textColor="@color/ui_77716a"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:id="@+id/report_expense_value"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="5dp"
+                                android:ellipsize="end"
+                                android:gravity="center"
+                                android:maxLines="1"
+                                android:textColor="@color/ui_b42b2b"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <View
+                            android:layout_width="1dp"
+                            android:layout_height="match_parent"
+                            android:background="@color/ui_efeae0" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/report_net"
+                                android:letterSpacing="0.05"
+                                android:textColor="@color/ui_77716a"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:id="@+id/report_net_value"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="5dp"
+                                android:ellipsize="end"
+                                android:gravity="center"
+                                android:maxLines="1"
+                                android:textColor="@color/ui_704900"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:layout_marginTop="22dp"
+                    android:text="@string/report_by_category"
+                    android:textColor="@color/ui_20252b"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:id="@+id/report_category_list"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="vertical" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:layout_marginTop="22dp"
+                    android:text="@string/report_by_account"
+                    android:textColor="@color/ui_20252b"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:id="@+id/report_account_list"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="vertical" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <include layout="@layout/page_bottom_bar" />
+</LinearLayout>

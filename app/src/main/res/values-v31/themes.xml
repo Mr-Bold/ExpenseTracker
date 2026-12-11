@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.Buildo" parent="Base.Theme.Buildo">
+        <item name="android:windowSplashScreenBackground">@android:color/white</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_logo</item>
+    </style>
+</resources>

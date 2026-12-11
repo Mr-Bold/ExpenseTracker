@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/bottom_navigation"
+    android:layout_width="match_parent"
+    android:layout_height="76dp"
+    android:background="@drawable/dashboard_bottom_background"
+    android:elevation="8dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="5dp"
+    android:paddingEnd="5dp">
+
+    <LinearLayout
+        android:id="@+id/nav_home"
+        style="@style/BottomNavigationItem"
+        android:contentDescription="@string/nav_home">
+
+        <ImageView
+            android:id="@+id/bottom_nav_item_icon"
+            style="@style/BottomNavigationIcon"
+            android:src="@drawable/ic_home_24" />
+
+        <TextView
+            android:id="@+id/bottom_nav_item_title"
+            style="@style/BottomNavigationTitle"
+            android:text="@string/nav_home" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/nav_transactions"
+        style="@style/BottomNavigationItem"
+        android:contentDescription="@string/nav_transactions">
+
+        <ImageView
+            android:id="@+id/bottom_nav_item_icon"
+            style="@style/BottomNavigationIcon"
+            android:src="@drawable/ic_receipt_24" />
+
+        <TextView
+            android:id="@+id/bottom_nav_item_title"
+            style="@style/BottomNavigationTitle"
+            android:text="@string/nav_transactions" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/nav_accounts"
+        style="@style/BottomNavigationItem"
+        android:contentDescription="@string/nav_accounts">
+
+        <ImageView
+            android:id="@+id/bottom_nav_item_icon"
+            style="@style/BottomNavigationIcon"
+            android:src="@drawable/ic_wallet_24" />
+
+        <TextView
+            android:id="@+id/bottom_nav_item_title"
+            style="@style/BottomNavigationTitle"
+            android:text="@string/nav_accounts" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/nav_reports"
+        style="@style/BottomNavigationItem"
+        android:contentDescription="@string/nav_reports">
+
+        <ImageView
+            android:id="@+id/bottom_nav_item_icon"
+            style="@style/BottomNavigationIcon"
+            android:src="@drawable/ic_chart_24" />
+
+        <TextView
+            android:id="@+id/bottom_nav_item_title"
+            style="@style/BottomNavigationTitle"
+            android:text="@string/nav_reports" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/nav_more"
+        style="@style/BottomNavigationItem"
+        android:contentDescription="@string/nav_more">
+
+        <ImageView
+            android:id="@+id/bottom_nav_item_icon"
+            style="@style/BottomNavigationIcon"
+            android:src="@drawable/ic_more_horiz_24" />
+
+        <TextView
+            android:id="@+id/bottom_nav_item_title"
+            style="@style/BottomNavigationTitle"
+            android:text="@string/nav_more" />
+    </LinearLayout>
+</LinearLayout>

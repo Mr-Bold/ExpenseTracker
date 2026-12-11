@@ -1,0 +1,46 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Buildo" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/ui_9a6e00</item>
+        <item name="colorOnPrimary">@color/ui_icon_white</item>
+        <item name="colorSecondary">@color/ui_704900</item>
+        <item name="colorSurface">@color/ui_ffffff</item>
+        <item name="colorOnSurface">@color/ui_20252b</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:colorAccent">@color/ui_9a6e00</item>
+    </style>
+
+    <style name="BottomNavigationItem">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">64dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:background">@drawable/bottom_navigation_item_background</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:gravity">center</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:paddingStart">2dp</item>
+        <item name="android:paddingTop">5dp</item>
+        <item name="android:paddingEnd">2dp</item>
+        <item name="android:paddingBottom">5dp</item>
+    </style>
+
+    <style name="BottomNavigationIcon">
+        <item name="android:layout_width">22dp</item>
+        <item name="android:layout_height">22dp</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+
+    <style name="BottomNavigationTitle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">6dp</item>
+        <item name="android:importantForAccessibility">no</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:textColor">@color/bottom_navigation_tint</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Theme.Buildo" parent="Base.Theme.Buildo" />
+</resources>

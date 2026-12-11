@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Buildo" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/ui_9a6e00</item>
+        <item name="colorOnPrimary">@color/ui_111111</item>
+        <item name="colorSecondary">@color/ui_704900</item>
+        <item name="colorSurface">@color/ui_ffffff</item>
+        <item name="colorOnSurface">@color/ui_20252b</item>
+        <item name="android:colorAccent">@color/ui_9a6e00</item>
+    </style>
+</resources>

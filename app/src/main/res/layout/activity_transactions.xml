@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ui_f7f5ef"
+    android:orientation="vertical">
+
+    <include
+        layout="@layout/page_header"
+        android:layout_width="match_parent"
+        android:layout_height="112dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="62dp"
+        android:background="@color/ui_f7f5ef"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/filter_all"
+            android:layout_width="0dp"
+            android:layout_height="42dp"
+            android:layout_marginEnd="7dp"
+            android:layout_weight="1"
+            android:minHeight="0dp"
+            android:text="@string/transactions_filter_all"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/transaction_filter_selected_background"
+            app:cornerRadius="16dp"
+            app:strokeColor="@color/transaction_filter_stroke"
+            app:strokeWidth="1dp"
+            android:textColor="@color/transaction_filter_selected_text"
+            android:insetBottom="0dp"
+            android:insetTop="0dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/filter_income"
+            android:layout_width="0dp"
+            android:layout_height="42dp"
+            android:layout_marginEnd="7dp"
+            android:layout_weight="1"
+            android:minHeight="0dp"
+            android:text="@string/transactions_filter_income"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/transaction_filter_unselected_background"
+            app:cornerRadius="16dp"
+            app:strokeColor="@color/transaction_filter_stroke"
+            app:strokeWidth="1dp"
+            android:textColor="@color/transaction_filter_unselected_text"
+            android:insetBottom="0dp"
+            android:insetTop="0dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/filter_expense"
+            android:layout_width="0dp"
+            android:layout_height="42dp"
+            android:layout_weight="1"
+            android:minHeight="0dp"
+            android:text="@string/transactions_filter_expense"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/transaction_filter_unselected_background"
+            app:cornerRadius="16dp"
+            app:strokeColor="@color/transaction_filter_stroke"
+            app:strokeWidth="1dp"
+            android:textColor="@color/transaction_filter_unselected_text"
+            android:insetBottom="0dp"
+            android:insetTop="0dp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="22dp"
+        android:paddingEnd="20dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:text="@string/transactions_history"
+            android:textColor="@color/ui_20252b"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/add_transaction_button"
+            android:layout_width="wrap_content"
+            android:layout_height="42dp"
+            android:contentDescription="@string/transaction_add"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:paddingStart="12dp"
+            android:paddingEnd="14dp"
+            android:text="@string/transaction_add_short"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/ui_9a6e00"
+            app:cornerRadius="14dp"
+            app:icon="@drawable/ic_add_24"
+            app:iconGravity="textStart"
+            app:iconPadding="5dp"
+            app:iconSize="18dp"
+            app:iconTint="@android:color/white" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/transactions_error"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="22dp"
+        android:layout_marginEnd="22dp"
+        android:text="@string/accounts_secure_storage_unavailable"
+        android:textColor="@color/ui_a12622"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/transactions_empty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="22dp"
+        android:layout_marginTop="18dp"
+        android:layout_marginEnd="22dp"
+        android:layout_marginBottom="18dp"
+        android:background="@drawable/dashboard_stats_background"
+        android:elevation="4dp"
+        android:gravity="center"
+        android:padding="22dp"
+        android:text="@string/transactions_empty"
+        android:textColor="@color/ui_666666"
+        android:visibility="gone" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingStart="22dp"
+        android:paddingEnd="22dp">
+
+        <LinearLayout
+            android:id="@+id/transactions_list"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+    </ScrollView>
+
+    <include layout="@layout/page_bottom_bar" />
+</LinearLayout>
